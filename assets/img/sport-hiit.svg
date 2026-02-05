@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" fill="none" role="img" aria-label="HIIT relay illustration">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="60" x2="1080" y2="740" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="0.52" stop-color="#FDF2F8"/>
+      <stop offset="1" stop-color="#EFF6FF"/>
+    </linearGradient>
+    <linearGradient id="track" x1="220" y1="520" x2="980" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0EA5E9" stop-opacity="0.18"/>
+      <stop offset="0.5" stop-color="#E11D48" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#F59E0B" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="runner" x1="520" y1="260" x2="740" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E11D48"/>
+      <stop offset="1" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="1200" height="800" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#020617" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect x="20" y="20" width="1160" height="760" rx="44" fill="url(#bg)"/>
+
+  <g filter="url(#shadow)">
+    <!-- Track -->
+    <path d="M220 560c160-130 320-170 540-140 98 14 160 42 220 76" stroke="url(#track)" stroke-width="90" stroke-linecap="round"/>
+    <path d="M240 564c156-122 310-160 520-132 92 12 150 38 208 70" stroke="#0F172A" stroke-opacity="0.08" stroke-width="12" stroke-linecap="round"/>
+
+    <!-- Runner (abstract) -->
+    <circle cx="602" cy="338" r="44" fill="url(#runner)"/>
+    <path d="M560 468c30-44 64-74 118-78" stroke="url(#runner)" stroke-width="26" stroke-linecap="round"/>
+    <path d="M540 512c44-26 82-34 146-20" stroke="#0F172A" stroke-opacity="0.22" stroke-width="22" stroke-linecap="round"/>
+    <path d="M610 420l-66 88" stroke="#E11D48" stroke-opacity="0.60" stroke-width="22" stroke-linecap="round"/>
+    <path d="M650 438l86 86" stroke="#0EA5E9" stroke-opacity="0.55" stroke-width="22" stroke-linecap="round"/>
+
+    <!-- Baton -->
+    <rect x="720" y="412" width="150" height="30" rx="15" fill="#F59E0B" fill-opacity="0.8"/>
+  </g>
+
+  <!-- Speed lines -->
+  <path d="M320 250h120" stroke="#0EA5E9" stroke-opacity="0.26" stroke-width="14" stroke-linecap="round"/>
+  <path d="M330 292h160" stroke="#E11D48" stroke-opacity="0.22" stroke-width="14" stroke-linecap="round"/>
+</svg>
